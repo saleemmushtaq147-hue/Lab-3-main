@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">LAB MAD</string>
+    <string name="register">Register</string>
+    <string name="first_name">Firsy name</string>
+    <string name="last_name">Last name</string>
+    <string name="email">Email</string>
+    <string name="gender">Gender</string>
+    <string name="m">Male</string>
+    <string name="f">Female</string>
+    <string name="browse">Add files</string>
+    <string name="submit_btn">Submit</string>
+    <string name="message">Message</string>
+    <string name="degree">Degree</string>
+    <string name="arfa_moti">tiddis/</string>
+
+    <string-array name="country_array">
+        <item>Select Country</item>
+        <item>Pakistan</item>
+        <item>United States</item>
+        <item>United Kingdom</item>
+        <item>Canada</item>
+        <item>Australia</item>
+    </string-array>
+
+</resources>
